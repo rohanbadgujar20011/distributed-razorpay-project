@@ -1,0 +1,7 @@
+com.distributed.razorpay.common_lib.util.SharedSecurityAutoConfiguration
+com.distributed.razorpay.common_lib.config.SharedKafkaAutoConfiguration
+com.distributed.razorpay.common_lib.web.SharedWebFilterAutoConfiguration
+com.distributed.razorpay.common_lib.idempotency.SharedResilienceAutoConfiguration
+com.distributed.razorpay.common_lib.audit.SharedAuditAutoConfiguration
+com.distributed.razorpay.common_lib.exception.SharedExceptionAutoConfiguration
+
